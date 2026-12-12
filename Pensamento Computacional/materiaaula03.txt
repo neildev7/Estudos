@@ -1,0 +1,11 @@
+Unidade de entrada: Recebimento de dados como por exemplo a idade
+
+CPU: Unidade central de processamento desse dado 
+
+Unidade de memoria: Armazenamento de dados
+
+Unidade de saída: Exibição do dado
+
+Unidade lógico-aritmética: Processamento lógico do dado, seja o calculo, função realizada por meio das entradas
+
+Unidade de controle = Garantir o sequenciamento de forma correta entre as diferentes partes de um software

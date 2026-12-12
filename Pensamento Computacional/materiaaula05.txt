@@ -1,0 +1,45 @@
+Linguagens de baixo nível: Mais próximos ao hardware
+Linguagens de alto nível: Mais amigáveis aos DEV's
+
+Começando pelo compilador, temos um código fonte escrito em uma linguagem de programação,
+que passa pelo compilador. Este traduz o código fonte em um código objeto, que 
+é escrito em linguagem de máquina. Esse código objeto pode ser interpretado 
+diretamente pelo hardware ou enviado para o sistema operacional, que orquestra 
+o funcionamento do hardware e permite a execução do código objeto. 
+As linguagens que utilizam o compilador são chamadas de linguagens compiladas. 
+Nesse tipo de linguagem, o código fonte não pode ser executado em tempo real; 
+é necessário convertê-lo para um código objeto em linguagem de máquina para que possa ser executado no computador.
+
+Por outro lado, existem as linguagens interpretadas, 
+que utilizam o interpretador.
+ Nesse tipo de linguagem, vamos direto do código fonte para o sistema operacional,
+  e a instrução é executada no hardware.
+   As instruções escritas no código fonte em uma linguagem 
+   de programação como Python, que é um exemplo de linguagem interpretada, 
+   são traduzidas em tempo real para a linguagem de máquina pelo interpretador, 
+   que é processado pelo hardware. Ou seja, ao executar um programa em Python, 
+   cada instrução é traduzida em tempo real para a linguagem de máquina, 
+   ao contrário de uma linguagem compilada, como as baseadas em C, C# e C++, 
+que fazem a tradução do código fonte para o código objeto antes da execução pelo hardware.
+
+
+Antes de construir qualquer código é importante entender a demanda, definir os requisitos da solução, logo em seguida
+é importante modelar a solução através de fluxogramas ou de pseudocódigos
+
+Programas = Lógica + linguagem
+
+Lógica = como resolver um problema
+Linguagem = como expressar essa solução de forma que o computador entenda
+
+Após modelar e organizar a solução de maneira logica
+
+Precisamos construir, testar e refatorar
+Aprimorando o código de forma continua
+    - Ciclos iterativos de desenvolvimento
+
+
+Debbuging: Identificar e corrigir bugs dentro do nosso código
+Erros são oportunidades de aprendizado continuo.
+
+Git: Sistema de controle de versão
+- Registra todo histórico de alterações no código.

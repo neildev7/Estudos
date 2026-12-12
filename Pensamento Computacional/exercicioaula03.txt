@@ -1,0 +1,122 @@
+Você está trabalhando no desenvolvimento de um sistema educacional que precisa exibir mensagens personalizadas para estudantes com base em sua média final. A regra de negócio definida pela equipe pedagógica é a seguinte:
+
+Média menor que 5,0: mensagem “Você está reprovado.”
+Média entre 5,0 e 6,9: mensagem “Você está de recuperação.”
+Média 7,0 ou mais: mensagem “Parabéns! Você foi aprovado.”
+
+
+notas = []
+
+
+ENQUANTO notas.quantidade > 0 {
+    SE (notas < 5.0) {
+        ESCREVA("Você está reprovado.")
+}
+    SENAO SE (notas < 7.0) {
+        ESCREVA("Você está de recuperação.")
+}
+    SENAO {
+        ESCREVA("Parabéns! Você foi aprovado.")
+    }
+}
+
+------------------------------------
+
+Você está desenvolvendo uma funcionalidade para um aplicativo de lanchonete.
+ O sistema precisa calcular o valor total de um pedido com base na quantidade de itens solicitados.
+
+O cliente pode pedir:
+
+Hambúrguer: R$ 12,00
+Batata frita: R$ 7,00
+Refrigerante: R$ 5,00
+Sua tarefa é criar um algoritmo em linguagem natural ou fluxograma que armazene os dados necessários em variáveis
+ e faça o cálculo do valor total com base nas quantidades informadas.
+
+
+// definindo valor para que dessa forma se há alteraçao fica mais facil de muda
+hamburguer = 12
+batata_frita = 7
+refri = 5 
+
+// perguntando quantidade
+qtdh = int(input("Qual será a quantidade de hamburguer?: " ))
+qtdb = int(input("Qual será a quantidade de batata frita?: " ))
+qtdr = int(input("Qual será a quantidade de refri?: " ))
+
+
+// multiplicando a quantidade de cada produto pelo seu valor
+conta_total = (qtdh * hamburguer) + (qtdb * batata_frita) + (qtdr * refri)
+
+// mostrando isso ao cliente
+print(f"O valor total da sua comanda foi de R$ {conta_total:.2f}. Acerte no caixa mais próximo!")
+
+------------------------------------
+
+Você está desenvolvendo o sistema de bilheteria para um cinema. Os clientes podem ter direito a meia-entrada em duas situações:
+
+Se tiverem menos de 18 anos
+ou
+Se forem estudantes
+Sua tarefa é criar um algoritmo em linguagem natural ou gráfica (usando fluxogramas, por exemplo)
+ que avalie as informações do cliente e exiba uma mensagem indicando se ele tem ou não direito ao desconto.
+
+idade = 18
+estudante = true
+
+se (idade < 18 OU estudante = true) {
+    exibir "Você tem direito a meia-entrada"
+} senao {
+    exibir "Você não tem direito a meia-entrada"
+}
+
+------------------------------------
+
+
+Você está desenvolvendo um sistema para uma empresa de delivery. O valor da taxa de entrega depende da distância até o cliente e se o pedido foi feito em um dia de chuva.
+
+As regras são:
+
+Para entregas até 5 km, a taxa é R$ 5,00.
+Entre 5 e 10 km, a taxa é R$ 8,00.
+Acima de 10 km, a taxa é R$ 10,00.
+Se estiver chovendo, acrescenta R$ 2,00 à taxa padrão.
+O desafio desta atividade é criar um algoritmo em linguagem natural que informe o valor final da entrega.
+
+
+distancia = 7
+chovendo = true
+
+se (distancia <= 5) {
+    taxa = 5
+} senao se (distancia > 5 E distancia <= 10) {
+    taxa = 8
+} senao {
+    taxa = 10
+}
+
+se (chovendo = true) {
+    taxa = taxa + 2
+}
+
+exibir "O valor total da entrega é R$" taxa
+
+
+--------------------------------------------------------
+
+Você está desenvolvendo um sistema de apoio para uma agência de viagens.
+ Uma das funcionalidades mais solicitadas é um conversor de moedas. O usuário informa um valor em reais (R$)
+  e o sistema precisa mostrar quanto isso representa em dólares (US$), usando uma taxa de câmbio definida pela empresa.
+
+Sua tarefa é criar um algoritmo em linguagem natural que use uma função para fazer essa conversão.
+ A função deve receber o valor em reais e a taxa de câmbio como entrada, e retornar o valor convertido.
+ 
+reais = float(input(Quantos reais você quer converter para USD?: ))
+taxa = 5,75
+
+funcao realpdolar(reais, taxa):
+    retornar (reais / taxa)
+
+f = realpdolar(reais, taxa)
+
+exibir "O valor em dolares que você converteu é de" f "dolares"

@@ -1,0 +1,54 @@
+Você foi contratado por uma cafeteria que deseja automatizar o atendimento no balcão.
+ O sistema deve permitir que o atendente registre os pedidos de cada cliente, 
+ calcule o valor total e aplique um desconto de 10% para clientes cadastrados.
+
+O processo deve funcionar da seguinte forma:
+
+O atendente informa quantos itens o cliente vai pedir.
+Para cada item, o sistema solicita o nome e o preço.
+Ao final, o sistema pergunta se o cliente é cadastrado.
+Se for, aplica o desconto e exibe o valor com desconto.
+Caso contrário, exibe o valor cheio.
+O desafio consiste em criar um algoritmo que represente essa lógica de forma completa.
+
+
+
+qtdpedidos = 0
+funcao pedidoNovo (nome, preco):
+    nome = input("Qual o nome do produto?: ")
+    valor = int(input("Qual o valor do produto?: "))
+    qtdpedidos = qtdpedidos + 1
+    return (nome, preco, qtdpedidos)
+
+cadastro = input("É cadastrado em nossa loja?: " )
+if (cadastro == "Sim") {
+    valorcomDesconto = valor * 0.90
+    console.log("O valor total ficou em" valorcomDesconto)
+} else if (cadastro == "Não") {
+    console.log("O valor total ficou em" valor)
+}
+
+
+versao corrigida
+
+
+total = 0
+
+qtdpedidos = input("Quantos itens o cliente deseja pedir?")
+
+para i de 1 até qtdpedidos:
+
+    nome = input("Qual o nome do produto?")
+    preco = input("Qual o preço do produto?")
+
+    total = total + preco
+
+cadastro = input("O cliente é cadastrado?")
+
+se (cadastro == "Sim") {
+    valorcomDesconto = total * 0.90
+    exibir "Cliente cadastrado!"
+    exibir "Total com desconto: R$" valorcomDesconto
+} senao {
+    exibir "Total sem desconto: R$" total
+}

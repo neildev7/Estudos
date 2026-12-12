@@ -1,0 +1,8 @@
+O que são LLMS?
+
+LLm significa large language modelarTreinados com grandes volumes de textos e códigos
+Geram respostas prováveis a partir do contexto
+Podem ajudar, mas também podem errar
+
+LLMs são modelos de linguagens capazes de gerar
+explicações, exemplos, resumos e código a partir de instruções em textos

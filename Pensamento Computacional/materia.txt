@@ -1,0 +1,42 @@
+**Pensamento Computacional**
+
+Pensamento computacional nada mais é que uma forma de resolução de problemas através de pensamento lógico, sendo ele
+através da entrada de dados (INPUT), o processamento e a saída (OUTPUT)
+
+Para exatamente tudo que realizamos na vida pode ser aplicado o pensamento computacional, pois é uma forma dinâmica
+e também otimizada de solucionarmos problemas
+
+**Economia Criativa**
+
+Abrange ciclos de criação, produção e distribuição de bens e serviços que utilizam criatividade e capital 
+intelectual como insumo primário.
+A economia criativa, portanto, não é apenas sobre arte ou cultura: é sobre como o pensamento criativo 
+transforma mercados e cria oportunidades. E o setor de software é um dos principais pilares dessa transformação.
+
+** Pensamento Computacional na Prática**
+
+Em virtude das demandas (problemas) que são requisitados, é necessário a compreensão profunda do assunto, comunicação regular
+com o time, como por exemplo o desenvolvimento com o marketing.
+Nós como desenvolvedores recebemos a demanda de forma bruta como um "Quero um site para pizzaria"
+E devemos através disso pensar como chegar até esse objetivo, seja ele complexo ou simples
+Em razão do pensamento computacional devemos sempre modularizar ou decompor todo o projeto, para que haja maior capacidade 
+de atualização, como também de manutenção.
+
+"Sempre que você divide um problema em partes, identifica padrões ou cria um passo a passo, está pensando computacionalmente."
+
+**Reconhecimento de padrões**
+
+Sempre quando um problema aparece repetidamente, é possível reconhecer esse padrão e treinar o software para que ele atenda
+de forma automatizada, sem que haja o atendimento da equipe responsável, dessa forma garantindo um atendimento flúido.
+
+** Reutilização de códigos já existentes**
+
+Sempre que possuir funções que existem dentro de outros websites, pode se inspirar e utilizar dessas funções para que atenda
+a demanda
+
+**Abstração**
+
+Abstrair é ocultar a complexidade e expor apenas o necessário.
+- Foco no essencial.
+- Criação de representações simplificadas.
+- Facilita a organização e a criação de grandes sistemas.
